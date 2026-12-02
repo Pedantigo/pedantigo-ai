@@ -615,3 +615,9 @@ Delivered in.** Parity status: `MISSING` / `PARTIAL (reuse pedantigo)` / `FOUNDA
   `builtin_tools.py` (7 tools), `output.py` (4 modes), `exceptions.py` (12 classes), `messages.py`
   (multimodal/part classes), `usage.py`, `settings.py`, `retries.py`, `direct.py`.
 - Pedantigo baseline from the core [`pedantigo`](https://github.com/Pedantigo/pedantigo) library.
+
+## Task Tracking
+
+| Scope | Tool | Location | Integration |
+| --- | --- | --- | --- |
+| local | claude-tasks | Claude Code session | native TaskCreate/TaskUpdate |

@@ -43,3 +43,8 @@ Thumbs.db
 *.swp
 *~
 internal-docs/
+.docsmith/state.json
+.docsmith/site/autogen/
+.docsmith/site/.venv/
+.docsmith/site/site/
+__pycache__/
