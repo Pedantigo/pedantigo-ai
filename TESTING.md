@@ -18,7 +18,7 @@ This guide describes how tests are written and run in Pedantigo AI.
 
 - **Table-driven.** Every test with more than one case uses a table and `t.Run`.
 - **Offline.** Tests must not need the network or an API key. Use the fake models
-  planned for Phase 2 of [ROADMAP.md](ROADMAP.md) (`TestModel`, `FunctionModel`).
+  planned for Phase 2 of [roadmap.md](roadmap.md) (`TestModel`, `FunctionModel`).
   A test that calls a real provider is an integration test: it must skip itself
   unless the provider API key is set.
 - **Strict.** Assert the exact outcome (value, error identity, error content), not

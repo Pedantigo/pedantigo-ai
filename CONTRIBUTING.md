@@ -2,7 +2,7 @@
 
 Pedantigo AI is a type-safe LLM agent framework for Go, built on
 [Pedantigo](https://github.com/Pedantigo/pedantigo). The design and build order are in
-[ROADMAP.md](ROADMAP.md).
+[roadmap.md](roadmap.md).
 
 ## Prerequisites
 

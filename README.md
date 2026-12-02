@@ -8,7 +8,7 @@ Type-safe LLM agent framework for Go, built on [Pedantigo](https://github.com/Pe
 
 > **Status: design phase.** This repository currently holds the design and roadmap.
 > The public API below is the *target* and is subject to change until the first tagged
-> release. See [ROADMAP.md](ROADMAP.md) for the dependency-ordered build plan.
+> release. See [roadmap.md](roadmap.md) for the dependency-ordered build plan.
 
 ## What it is
 
@@ -67,7 +67,7 @@ for _, s := range res.Output.Steps {
 
 ## Scope (planned feature pillars)
 
-See [ROADMAP.md](ROADMAP.md) for the full breakdown and build order.
+See [roadmap.md](roadmap.md) for the full breakdown and build order.
 
 | Pillar | Covers | Status |
 |--------|--------|--------|

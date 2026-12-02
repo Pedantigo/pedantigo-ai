@@ -10,5 +10,5 @@
 //
 // During the design phase this package exposes only version information. The
 // agent, model, output, tool, and message APIs are under active design; see
-// ROADMAP.md for the dependency-ordered build plan.
+// roadmap.md for the dependency-ordered build plan.
 package pai
